@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>Taller de Python · Aprende practicando</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/material-darker.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><div class="header-inner"><a class="brand" href="#">🐍 <span>Taller de Python<small>Aprende practicando</small></span></a><span class="badge">PRIMER SEMESTRE</span></div></header>
+  <main>
+    <section class="intro"><div><span class="eyebrow">TU ESPACIO PARA APRENDER</span><h1>La lógica se aprende <em>practicando.</em></h1><p>44 retos de algoritmia para empezar a programar en Python. Escribe, experimenta y aprende a tu ritmo.</p><a class="primary" href="#ejercicios">Explorar ejercicios <span>→</span></a></div><div class="intro-card"><span>tu_primer_programa.py</span><pre><b>nombre</b> = <i>input</i>("¿Cómo te llamas? ")
+<i>print</i>("¡Hola,", nombre, "!")
+
+<small># Cada gran programador
+# comenzó con un primer paso.</small></pre><div class="dots">● ● ● <span>Python 3</span></div></div></section>
+    <section class="catalog" id="ejercicios"><div class="section-head"><div><span class="eyebrow">ELIGE TU PRÓXIMO RETO</span><h2>Ejercicios del taller</h2><p>Basados en el taller de algoritmia. Selecciona uno para comenzar.</p></div><div class="count"><strong id="total">44</strong><span>ejercicios</span></div></div><div class="filters"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar un ejercicio..." aria-label="Buscar ejercicio"></label><select id="filter" aria-label="Filtrar ejercicios"><option value="all">Todos los ejercicios</option><option value="main">Ejercicios principales</option><option value="proposed">Ejercicios propuestos</option></select></div><div id="list"></div><p id="empty" hidden>No encontramos ejercicios con esa búsqueda.</p></section>
+  </main>
+  <footer>Hecho para aprender, equivocarse y volver a intentar. <span>🐍 Taller de Python</span></footer>
+  <dialog id="exercise-dialog"><div class="dialog-head"><div><span class="eyebrow" id="exercise-label"></span><h2 id="exercise-title"></h2></div><button id="close" class="icon-button" aria-label="Cerrar">✕</button></div><div class="workspace"><div class="instructions"><h3>Tu reto</h3><p id="description"></p><div class="note"><strong>💡 Pista</strong><p id="hint"></p></div><div id="example-box" class="example"><strong>Ejemplo para probar este ejercicio</strong><pre id="example"></pre></div><p class="subtle">Al pulsar «Ejecutar», escribe cada dato que solicite tu programa directamente en el panel de resultado y pulsa Enter.</p></div><div class="editor-area">
+    <div class="actions"><button id="run" class="primary">▶ Ejecutar</button><button id="check" class="secondary">✓ Comprobar</button><button id="stop" class="secondary" disabled>■ Detener</button><button id="reset" class="text-button">Restaurar código</button></div>
+    <div class="coding-layout">
+      <section class="code-panel"><div class="panel-title"><label for="code">Tu código <span>Python 3</span></label></div><textarea id="code" spellcheck="false" aria-label="Código Python"></textarea></section>
+      <section class="result-panel"><div class="panel-title"><span>Resultado</span><span id="status">Listo para comenzar</span></div><div class="console"><pre id="output" class="output" aria-live="polite">Aquí aparecerá el resultado de tu programa.</pre><form id="console-form" hidden><label for="console-input">Tu respuesta:</label><input id="console-input" type="text" autocomplete="off" aria-label="Escribe el dato solicitado"><button type="submit">Enviar ↵</button></form></div></section>
+    </div>
+  </div></div></dialog>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.min.js"></script>
+  <script src="exercises.js"></script><script src="app.js?v=interactive-2"></script>
+</body>
+</html>

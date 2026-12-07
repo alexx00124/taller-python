@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{font-family:"DM Sans",sans-serif;color:#172554;background:#f8fafc;font-synthesis:none}*{box-sizing:border-box}body{margin:0}header{background:#fff;border-bottom:1px solid #e6ebf2}.header-inner{max-width:1200px;margin:auto;padding:18px 28px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:10px;align-items:center;color:#16264e;text-decoration:none;font-family:"Space Grotesk",sans-serif;font-size:20px;font-weight:700}.brand small{display:block;color:#8290a5;font:500 11px "DM Sans",sans-serif;letter-spacing:.04em}.badge,.eyebrow{color:#168676;font-size:11px;letter-spacing:.13em;font-weight:700}.badge{background:#e8f7f3;padding:9px 13px;border-radius:20px}main{max-width:1200px;margin:auto;padding:0 28px}.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:82px 0 86px}.intro h1{font:700 clamp(40px,5vw,64px)/1.08 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin:18px 0}.intro h1 em{font-style:normal;color:#16a08b}.intro p,.section-head p{color:#687890;line-height:1.7}.intro p{max-width:510px;font-size:17px;margin-bottom:30px}.primary,.secondary{border:0;cursor:pointer;border-radius:8px;padding:13px 19px;font:700 14px "DM Sans",sans-serif}.primary{background:#17a38d;color:white;text-decoration:none;display:inline-flex;gap:18px;align-items:center}.primary:hover{background:#118976}.intro-card{background:#172447;color:#aebdd7;border-radius:14px;padding:24px 26px;box-shadow:0 24px 50px #20335525;transform:rotate(2deg);font-size:12px}.intro-card>span{color:#8193b5}.intro-card pre{font:14px/1.9 monospace;color:#f0d49b;white-space:pre-wrap;margin:28px 0}.intro-card pre b{color:#80d7c6}.intro-card pre i{color:#b9a8f5;font-style:normal}.intro-card pre small{color:#7083a5}.dots{border-top:1px solid #33415f;padding-top:15px;color:#54bba8;letter-spacing:4px}.dots span{float:right;letter-spacing:0;color:#8697b4}.catalog{padding-bottom:90px}.section-head{display:flex;justify-content:space-between;align-items:end}.section-head h2,.dialog-head h2{font:700 32px "Space Grotesk",sans-serif;letter-spacing:-.04em;margin:10px 0}.section-head p{margin:0}.count{display:flex;gap:8px;align-items:baseline;color:#8492a5;font-size:13px}.count strong{font:700 30px "Space Grotesk";color:#19a18c}.filters{display:flex;gap:12px;margin:30px 0}.search{flex:1;background:white;border:1px solid #e0e7ef;border-radius:8px;display:flex;align-items:center;padding:0 14px;color:#8da0b2;font-size:24px}.search input{border:0;outline:0;padding:13px;width:100%;font:14px "DM Sans"}select{background:white;border:1px solid #e0e7ef;border-radius:8px;padding:12px;color:#46566d}.group{margin:24px 0}.group-title{display:flex;gap:10px;align-items:center;margin-bottom:12px;font:700 15px "Space Grotesk"}.group-title span{color:#19a18c;background:#e3f6f0;padding:7px 9px;border-radius:6px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{text-align:left;cursor:pointer;background:white;border:1px solid #e7edf3;border-radius:10px;padding:18px;min-height:118px;transition:.2s;color:#172554}.card:hover{border-color:#70cab9;transform:translateY(-2px);box-shadow:0 8px 24px #1e555b10}.card-top{display:flex;justify-content:space-between;align-items:center;color:#19a18c;font-size:11px;font-weight:700;letter-spacing:.08em}.card-top span:last-child{color:#a7b4c3;font-size:17px}.card h3{font:700 16px "Space Grotesk";margin:12px 0 5px}.card p{font:12px/1.5 "DM Sans";color:#8391a3;margin:0}footer{border-top:1px solid #e5ebf2;padding:25px max(28px,calc((100vw - 1144px)/2));font-size:12px;color:#90a0b2;display:flex;justify-content:space-between}dialog{border:0;border-radius:15px;width:min(1100px,95vw);max-height:92vh;padding:0;color:#172554;box-shadow:0 30px 80px #06163455}dialog::backdrop{background:#0f1e39ad}.dialog-head{padding:24px 28px;border-bottom:1px solid #e7edf3;display:flex;justify-content:space-between;align-items:start}.dialog-head h2{font-size:25px;margin-bottom:0}.icon-button{border:0;background:#f1f5f9;border-radius:8px;padding:10px;cursor:pointer}.workspace{display:grid;grid-template-columns: .8fr 1.2fr}.instructions{padding:25px 28px;line-height:1.7;color:#53637a;font-size:14px}.instructions h3{color:#172554;font:700 18px "Space Grotesk"}.note,.example{background:#eaf8f4;padding:15px;border-radius:8px;margin-top:22px;color:#35665d}.note p{margin:6px 0 0}.example{background:#f3f6fa;color:#53637a}.example pre{white-space:pre-wrap;margin-bottom:0}.subtle{font-size:12px;color:#8794a6}.editor-area{background:#f7f9fc;padding:25px 28px}.editor-area label{display:block;font-size:10px;font-weight:700;letter-spacing:.1em;color:#6e7e92;margin:0 0 8px}.editor-area label span{float:right;color:#9ba9b8;text-transform:none;letter-spacing:0}.editor-area textarea{display:block;width:100%;resize:vertical;border:1px solid #dce5ed;border-radius:8px;padding:13px;font:13px/1.6 monospace;outline-color:#17a38d;margin-bottom:17px}.editor-area #code{height:220px;background:#172447;color:#e8effb;border:0;tab-size:4}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.secondary{background:#e6eff0;color:#21796d}.secondary:disabled{opacity:.45;cursor:not-allowed}.text-button{background:none;border:0;color:#8290a2;cursor:pointer}.output{margin:0;background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:14px;min-height:75px;white-space:pre-wrap;overflow-wrap:anywhere;color:#44556d;font:13px/1.6 monospace;max-height:240px;overflow:auto}@media(max-width:760px){.intro{grid-template-columns:1fr;padding:50px 0;gap:30px}.intro-card{transform:none}.cards{grid-template-columns:repeat(2,1fr)}.workspace{grid-template-columns:1fr}.filters{flex-direction:column}.section-head{align-items:start}.badge{display:none}footer{gap:15px;flex-direction:column}}@media(max-width:450px){.cards{grid-template-columns:1fr}.count{display:none}main{padding:0 18px}}
+
+/* Un espacio de trabajo amplio y vertical para leer y escribir con comodidad. */
+dialog{width:min(1400px,96vw);max-width:none;max-height:96vh;overflow-y:auto}
+.dialog-head{padding:28px 36px}
+.dialog-head .eyebrow{font-size:13px}
+.dialog-head h2{font-size:32px}
+.icon-button{font-size:18px;padding:12px 16px}
+.workspace{display:block}
+.instructions,.editor-area{padding:30px 36px}
+.instructions{font-size:18px;line-height:1.75}
+.instructions h3{font-size:23px;margin:0 0 12px}
+.instructions p{margin-top:0}
+.note,.example{padding:20px;font-size:17px}
+.example pre{font-size:16px;line-height:1.6}
+.subtle{font-size:15px;line-height:1.6}
+.editor-area label{font-size:13px;margin-bottom:10px}
+.editor-area textarea{font-size:16px;line-height:1.7;padding:18px}
+.editor-area #code{height:400px;min-height:260px}
+.actions{gap:12px;margin-bottom:26px}
+.actions button{font-size:16px;padding:14px 20px}
+.output{font-size:16px;line-height:1.7;min-height:120px;max-height:400px;padding:18px}
+@media(max-width:760px){
+  dialog{width:96vw;max-height:96vh}
+  .dialog-head,.instructions,.editor-area{padding:22px}
+  .dialog-head h2{font-size:26px}
+  .instructions{font-size:17px}
+  .editor-area #code{height:320px}
+}
+
+/* Editor y consola lado a lado, como en un entorno de programación. */
+.coding-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid #3d4758;border-radius:10px;overflow:hidden;background:#212121}
+.code-panel,.result-panel{min-width:0;background:#212121;color:#e3e8f2}
+.result-panel{border-left:1px solid #46505d;background:#1b1e26}
+.panel-title{min-height:52px;padding:15px 18px;background:#292e38;border-bottom:1px solid #46505d;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px;font-weight:700;color:#eef2f9}
+.editor-area .panel-title label{color:inherit;font-size:15px;letter-spacing:0;margin:0;width:100%;text-transform:none}
+.panel-title span:last-child,.editor-area .panel-title label span{font-size:12px;color:#aab5c4;font-weight:400}
+.CodeMirror{height:440px;font:16px/1.7 monospace}
+.CodeMirror-scroll{min-height:440px}
+.editor-area .code-panel #code{height:440px;min-height:0;margin:0;border-radius:0}
+.result-panel .output{border:0;border-radius:0;margin:0;padding:20px;min-height:440px;max-height:440px;background:transparent;color:#e4eaf4;font-size:15px;overflow:auto}
+.input-area{margin-top:26px}
+.input-area textarea{max-width:100%;background:#fff;color:#172554}
+@media(max-width:760px){
+  .coding-layout{grid-template-columns:1fr}
+  .result-panel{border-left:0;border-top:1px solid #46505d}
+  .CodeMirror,.editor-area .code-panel #code{height:320px}
+  .CodeMirror-scroll{min-height:320px}
+  .result-panel .output{min-height:180px;max-height:320px}
+}
+
+/* La entrada aparece en la consola cuando Python solicita un dato. */
+.result-panel .console{min-height:440px;max-height:440px;overflow:auto}
+.result-panel .console .output{min-height:0;max-height:none;overflow:visible;padding-bottom:4px}
+#console-form:not([hidden]){display:flex;align-items:center;gap:8px;padding:8px 20px 20px;color:#d4dce8}
+#console-form label{flex:none;color:#c8d4e3;font-size:13px;letter-spacing:0;margin:0}
+#console-input{min-width:0;flex:1;background:#303746;color:#fff;border:1px solid #668779;border-radius:5px;padding:9px;font:16px monospace}
+#console-form button{border:0;border-radius:5px;background:#17a38d;color:white;padding:10px;cursor:pointer}
+@media(max-width:760px){.result-panel .console{min-height:180px;max-height:320px}}
