@@ -2,6 +2,31 @@
 
 Aplicación web para practicar los 44 ejercicios del taller de algoritmia. Los estudiantes escriben y ejecutan Python en su navegador; no hace falta instalar Python ni contratar un servidor.
 
+**[Abrir el taller de Python](https://alexx00124.github.io/taller-python/)** · [Ver el código en GitHub](https://github.com/alexx00124/taller-python)
+
+## ¿Qué encontrarás?
+
+- **44 ejercicios:** 16 principales y 28 propuestos, organizados según el taller original.
+- Un editor de Python con colores y números de línea.
+- Ejecución en el navegador, con entrada de datos en el panel de resultado.
+- Pistas, explicaciones de errores frecuentes y pruebas orientativas.
+- Guardado automático del código en el navegador del estudiante.
+
+Los ejercicios practican comparaciones, ciclos, sumatorias, figuras geométricas, números primos, conversiones, nómina y otros problemas de lógica.
+
+## Cómo empezar a practicar
+
+1. Abre el [taller en línea](https://alexx00124.github.io/taller-python/) y elige un ejercicio.
+2. Lee el reto y la pista. Escribe tu solución en el editor.
+3. Pulsa **Ejecutar**. Si tu programa usa `input()`, escribe cada respuesta en el panel de resultado y pulsa Enter.
+4. Pulsa **Comprobar** para probar tu solución con los ejemplos disponibles. Lee las indicaciones y vuelve a intentarlo si es necesario.
+
+Las comprobaciones ayudan a practicar, pero no sustituyen la revisión de un docente. Dos ejercicios de reflexión requieren revisión manual.
+
+## Tecnologías
+
+El sitio está construido con HTML, CSS y JavaScript. Usa [Pyodide](https://pyodide.org/) para ejecutar Python y [CodeMirror](https://codemirror.net/5/) para el editor. Está publicado con GitHub Pages y necesita conexión a internet para cargar estas herramientas.
+
 ## Probar en tu computadora
 
 Desde esta carpeta, ejecuta:
